@@ -1,5 +1,6 @@
 ## Commit message 
 * Title : [Stack] Component Part x 
+
   * ex) [React] Result Part 2
 * Body : 간략한 커밋 전달 내용
 
@@ -12,12 +13,14 @@
 
 ## Issue card
 * Title : [Stack] Feature Component
+
   * ex) [React] Game Background Component
   * ex) [Redux-saga] 비동기 액션
 * Body : 상세내용 적기
 
 ## Branch name
 * feature/issueNumber/cardName
+
   * ex) feature/1/createReactApp
 
 ## 변수 이름 
