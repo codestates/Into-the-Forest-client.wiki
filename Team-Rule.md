@@ -1,18 +1,22 @@
-## PR 형식
-* Title : ex) [React/API/Task/...] 해당 내용
-* Body : 코드 설명 (다소 상세히)
-
 ## Commit message 
-* Title : ex) [React/API/Task/...] 해당 내용
-* Body : 간략한 커밋 내용
+* Title : [Stack] Component Part x 
+  * ex) [React] Result Part 2
+* Body : 간략한 커밋 전달 내용
 
-## Issue Card 생성 형식
+## Pull Requests
+* Title : Issue Card Name
+  * ex) [React] Game Background Component
+  * ex) [Redux-saga] 비동기 액션
+
+* Body : 커밋 메시지보다 상세한 작업 내용 기록하기
+
+## Issue card
 * Title : [Stack] Feature Component
   * ex) [React] Game Background Component
   * ex) [Redux-saga] 비동기 액션
 * Body : 상세내용 적기
 
-## branch 이름 형식
+## Branch name
 * feature/issueNumber/cardName
   * ex) feature/1/createReactApp
 
