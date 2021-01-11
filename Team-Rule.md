@@ -1,9 +1,9 @@
 ## PR 형식
-* Title : [React/API/Task/...] 해당 내용
+* Title : ex) [React/API/Task/...] 해당 내용
 * Body : 코드 설명 (다소 상세히)
 
 ## Commit message 
-* Title : [React/API/Task/...] 해당 내용
+* Title : ex) [React/API/Task/...] 해당 내용
 * Body : 간략한 커밋 내용
 
 ## Issue 형식
@@ -24,6 +24,9 @@ recommended
 
 ## Node version:
 v14.15.3 (LTS)
+
+## TypeScript version:
+v4.1.3
 
 
 ## Wiki
