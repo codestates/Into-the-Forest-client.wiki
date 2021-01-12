@@ -30,7 +30,7 @@ Camel-case
 recommended
 
 ## Node version:
-v14.15.3 (LTS)
+v14.15.4 (LTS)
 
 ## TypeScript version:
 v4.1.3
