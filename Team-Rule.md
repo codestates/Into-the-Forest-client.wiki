@@ -1,5 +1,7 @@
 ## Commit message 
-* Title : [Stack] Component Part x 
+* gitmoji -c 로 커밋합니다 
+* 상황에 맞는 적절한 이모지 선택해서 커밋하기
+* Title : 🔥 [Stack] Component Part x 
 
   * ex) [React] Result Part 2
 * Body : 간략한 커밋 전달 내용
