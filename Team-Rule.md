@@ -1,17 +1,15 @@
 ## Commit message 
 * gitmoji -c 로 커밋합니다 
-* 상황에 맞는 적절한 이모지 선택해서 커밋하기
-* Title : 🔥 [Stack] Component Part x 
-
-  * ex) [React] Result Part 2
-* Body : 간략한 커밋 전달 내용
+  * 상황에 맞는 적절한 이모지 선택해서 커밋하기
+  * Title : 🔥 간략한 커밋 전달 내용
+  * Body : Optional
 
 ## Pull Requests
-* Title : Issue Card Name
+* Title : [Stack]Issue Card Name
   * ex) [React] Game Background Component
   * ex) [Redux-saga] 비동기 액션
 
-* Body : 커밋 메시지보다 상세한 작업 내용 기록하기
+* Body : 모든 작업 내용 상세하게 기록하기
 
 ## Issue card
 * Title : [Stack] Feature Component
