@@ -1,6 +1,6 @@
 ## Commit message 
 * gitmoji -c 로 커밋합니다 
-  * Gitmoji : 상황에 맞는 적절한 이모지 선택
+  * Emoji : 상황에 맞는 적절한 이모지 선택
   * Title : 간략한 내용
   * Body : (Optional)
 
