@@ -1,7 +1,7 @@
 ## Scraper Meeting Note
 <details>
 <summary>1월 18일(월) - 힘든 월요일을 이겨내고 다같이 으쌰으쌰</summary>
-<div markdown="1">
+<div markdown="2">
 
 # 1월 18일 (월) 미팅일지
 **회의 내용 SUMMARY**
