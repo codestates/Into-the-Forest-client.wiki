@@ -76,7 +76,7 @@
 <div markdown="2">
 <br>
 
-![badge](https://img.shields.io/static/v1?label=Github&message=mnmms&color=orange&style=for-the-badge&logo=github)  
+![badge](https://img.shields.io/static/v1?label=Github&message=mnmms&color=03897BB&style=for-the-badge&logo=github)  
 - **Role** : Team Leader  
 - **Position** : Front-end
 - **Stack** : React, React Hooks, Redux, Postcss, Javascript, HTML, AWS S3, AWS Route53
