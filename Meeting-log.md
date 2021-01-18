@@ -3,26 +3,24 @@
 <summary>1월 18일(월) - 힘든 월요일을 이겨내고 다같이 으쌰으쌰</summary>
 <div markdown="2">
 
-# 1월 18일 (월) 미팅일지
-**회의 내용 SUMMARY**
-- wiki 수정 
-  - work flow 플랫폼 변경 figma -> miro
-  - directory structure 추가
-  - 사용 스택 (technologies used) 수정 
-- 
-- 도메인 적용에 의해 클라이언트 주소가 바뀌었으니 그에 맞춰서 dey 코드 수정
-- 란영님께서 플로우차트 제작
-- 영모님께서 발표 준비 ppt 제작
-- 소정님께서 사용 스택 이미지 제작
-- 저(금교중)는 gif로 실제 서비스 작동 영상 촬영
-- 마지막으로 클라이언트의 스크랩 저장소 파트 마무리하기로.
+## 1월 18일 (월) 미팅일지
+### 회의 내용 SUMMARY
+#### Proposal
+  - [경훈] 미니 게임 아이디어 제안
+    - 스테이지 중간에 카드게임, 두더지게임 추가하기로 함
+
+  - [경훈, 소정] wiki 수정 
+    - work flow 플랫폼 변경 figma -> miro (보류)
+    - directory structure 추가
+    - 사용 스택 (technologies used) 수정 
+  - [윤지] .env 파일 dev, production 나누기  
+#### To do
+  - [경훈] 카드게임 90% 완료 및 두더지 게임 만들기. webRTC로 스크린 레코드 찾아보기 (화상 : mediaDevices.getUserMedia, 게임 스트리밍 : RecordRTC)
+  - [소정] 리액트/리덕스 컴포넌트 계획 및 구성, work flow 보면서 상태 관리 계획 
+  - [재진] 프레임워크 phaser에 사용될 tile map을 제작 중. tile map은 각 오브젝트가 기록된 위치 정보를 나타내는 맵으로 추후 포션, 코인(뼈다귀), 바위, 구덩이 오브젝트 추가 예정
+  - [윤지] api 문서 수정, 엔드포인트 /record/load password 구분 추가, 카카오 Oauth, 공유 기능 찾아보기
 
 
-**Action items**
-- [x]  아이디어 기획
-- [x]  깃헙 레포지토리 생성
-- [x]  팀명 정하기
-- [x]  각 포지션 별 구현해야 할 세부내용 파악
 </div>
 </details>
 <details>
