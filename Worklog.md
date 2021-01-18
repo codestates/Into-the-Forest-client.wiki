@@ -4,7 +4,7 @@
 <div markdown="2">
 <br>
 
-![badge](https://img.shields.io/static/v1?label=Github&message=yeongbba&color=blue&style=for-the-badge&logo=github)  
+![badge](https://img.shields.io/static/v1?label=Github&message=Youn-Ji&color=skyblue&style=for-the-badge&logo=github)  
 - **Role** : Team Leader  
 - **Position** : Front-end
 - **Stack** : React, React Hooks, Redux, Postcss, Javascript, HTML, AWS S3, AWS Route53
