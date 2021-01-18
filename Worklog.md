@@ -40,7 +40,7 @@
 <div markdown="2">
 <br>
 
-![badge](https://img.shields.io/static/v1?label=Github&message=RIA&color=dodgerblue&style=for-the-badge&logo=github)  
+![badge](https://img.shields.io/static/v1?label=Github&message=RIA&color=03897B&style=for-the-badge&logo=github)  
 - **Role** : Team Leader  
 - **Position** : Front-end
 - **Stack** : React, React Hooks, Redux, Postcss, Javascript, HTML, AWS S3, AWS Route53
@@ -76,7 +76,7 @@
 <div markdown="2">
 <br>
 
-![badge](https://img.shields.io/static/v1?label=Github&message=mnmms&color=AA00FF&style=for-the-badge&logo=github)  
+![badge](https://img.shields.io/static/v1?label=Github&message=mnmms&color=00C7B7&style=for-the-badge&logo=github)  
 - **Role** : Team Leader  
 - **Position** : Front-end
 - **Stack** : React, React Hooks, Redux, Postcss, Javascript, HTML, AWS S3, AWS Route53
