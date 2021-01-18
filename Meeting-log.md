@@ -16,7 +16,7 @@
 #### To do
   - [경훈] 카드게임 90% 완료 및 두더지 게임 만들기. <br/> webRTC로 스크린 레코드 찾아보기 (화상 : mediaDevices.getUserMedia, 게임 스트리밍 : RecordRTC)
   - [소정] 리액트/리덕스 컴포넌트 계획 및 구성, work flow 보면서 상태 관리 계획 
-  - [재진] 프레임워크 phaser에 사용될 tile map을 제작 중. <br/> tile map은 각 오브젝트가 기록된 위치 정보를 나타내는 맵으로 추후 포션, 코인(뼈다귀), 바위, 구덩이 오브젝트 추가 예정
+  - [재진] phaser플랫폼에 tile map 기술을 이용. 포인트,포션 등의 위치정보 로드 및 렌더링.(Tiled Map Editor 이용) <br/> 추후 포션, 코인(뼈다귀), 바위, 구덩이 오브젝트 추가 예정
   - [윤지] api 문서 수정, 엔드포인트 /record/load에서 password 구분 추가, 카카오 Oauth, 공유 기능 찾아보기
 
 
