@@ -47,9 +47,9 @@
   - 로고 : 확정. 살짝의 수정 필요
   - 게임 속도 전반적 설정  
     - 주캐 속도: 550 (src/phaser/scenes/Stage1.ts 174번째줄)
-    - 배경: 0.3 (src/phaser/scenes/Stage1.ts 175번째줄)
-    - 중력: 2000 (src/phaser/index.ts 33번째줄)
-    - 점프 높이: -600 (src/phaser/scenes/Stage1.ts 192번째줄)
+    - 배경: 0.3 (src/phaser/scenes/Stage1.ts 175번째줄) - 임의
+    - 중력: 3500 (src/phaser/index.ts 33번째줄) -임의 
+    - 점프 높이: -800 (src/phaser/scenes/Stage1.ts 192번째줄) -임의
 #### To do
   - [전원] AWS EC2의 로드밸런스(ELB)를 사용해 https 요청을 http로 리다이렉팅  
   - [소정] 점심시간 전까지 리소스 작업 마무리, 후에는 개인/멀티 선택 페이지 구현, 포션/주캐릭터 만들기
