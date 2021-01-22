@@ -1,4 +1,4 @@
-## Scraper Meeting Note
+## Into the Forest Meeting Note
 <details>
 <summary>1월 18일(월) - 힘든 월요일을 이겨내고 다같이 으쌰으쌰</summary>
 <div markdown="2">
@@ -183,6 +183,139 @@
 <div markdown="1">
 
 ## 1월 25일 (월) 미팅일지
+### 회의 내용 SUMMARY
+#### Proposal
+  - [재진] 
+  - [경훈] 
+  - [소정]
+  - [윤지] 
+#### Conclusions
+  - 
+#### To do
+  - [전원]   
+  - [소정] 
+  - [윤지] 
+  - [재진]          
+  - [경훈] 
+
+</div>
+</details>
+
+<details> 
+<summary>1월 26일(화)</summary>
+<div markdown="1">
+
+## 1월 26일 (화) 미팅일지
+### 회의 내용 SUMMARY
+#### Proposal
+  - [재진] 
+  - [경훈] 
+  - [소정]
+  - [윤지] 
+#### Conclusions
+  - 
+#### To do
+  - [전원]   
+  - [소정] 
+  - [윤지] 
+  - [재진]          
+  - [경훈] 
+
+</div>
+</details>
+<details> 
+<summary>1월 27일(수)</summary>
+<div markdown="1">
+
+## 1월 27일 (수) 미팅일지
+### 회의 내용 SUMMARY
+#### Proposal
+  - [재진] 
+  - [경훈] 
+  - [소정]
+  - [윤지] 
+#### Conclusions
+  - 
+#### To do
+  - [전원]   
+  - [소정] 
+  - [윤지] 
+  - [재진]          
+  - [경훈] 
+
+</div>
+</details>
+<details> 
+<summary>1월 28일(목)</summary>
+<div markdown="1">
+
+## 1월 28일 (목) 미팅일지
+### 회의 내용 SUMMARY
+#### Proposal
+  - [재진] 
+  - [경훈] 
+  - [소정]
+  - [윤지] 
+#### Conclusions
+  - 
+#### To do
+  - [전원]   
+  - [소정] 
+  - [윤지] 
+  - [재진]          
+  - [경훈] 
+
+</div>
+</details>
+<details> 
+<summary>1월 29일(금)</summary>
+<div markdown="1">
+
+## 1월 29일 (금) 미팅일지
+### 회의 내용 SUMMARY
+#### Proposal
+  - [재진] 
+  - [경훈] 
+  - [소정]
+  - [윤지] 
+#### Conclusions
+  - 
+#### To do
+  - [전원]   
+  - [소정] 
+  - [윤지] 
+  - [재진]          
+  - [경훈] 
+
+</div>
+</details>
+<details> 
+<summary>1월 30일(토)</summary>
+<div markdown="1">
+
+## 1월 30일 (토) 미팅일지
+### 회의 내용 SUMMARY
+#### Proposal
+  - [재진] 
+  - [경훈] 
+  - [소정]
+  - [윤지] 
+#### Conclusions
+  - 
+#### To do
+  - [전원]   
+  - [소정] 
+  - [윤지] 
+  - [재진]          
+  - [경훈] 
+
+</div>
+</details>
+<details> 
+<summary>1월 31일(일)</summary>
+<div markdown="1">
+
+## 1월 31일 (일) 미팅일지
 ### 회의 내용 SUMMARY
 #### Proposal
   - [재진] 
