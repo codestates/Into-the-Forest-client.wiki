@@ -133,10 +133,10 @@
 </details>
 
 <details> 
-<summary>1월 21일(목)</summary>
+<summary>1월 23일(토)</summary>
 <div markdown="1">
 
-## 1월 21일 (목) 미팅일지
+## 1월 23일 (토) 미팅일지
 ### 회의 내용 SUMMARY
 #### Proposal
   - [재진] 
@@ -156,10 +156,10 @@
 </details>
 
 <details> 
-<summary>1월 21일(목)</summary>
+<summary>1월 24일(일)</summary>
 <div markdown="1">
 
-## 1월 21일 (목) 미팅일지
+## 1월 24일 (일) 미팅일지
 ### 회의 내용 SUMMARY
 #### Proposal
   - [재진] 
@@ -179,10 +179,10 @@
 </details>
 
 <details> 
-<summary>1월 21일(목)</summary>
+<summary>1월 25일(월)</summary>
 <div markdown="1">
 
-## 1월 21일 (목) 미팅일지
+## 1월 25일 (월) 미팅일지
 ### 회의 내용 SUMMARY
 #### Proposal
   - [재진] 
