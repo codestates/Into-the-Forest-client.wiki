@@ -1,5 +1,3 @@
-* 홈
-
 
 * 팀
     * <a href=https://github.com/codestates/Into-the-Forest-client/wiki/worklog>Worklog<a>
