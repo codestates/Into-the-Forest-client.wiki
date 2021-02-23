@@ -12,4 +12,3 @@ Welcome to the Into the Forest wiki!
     * <a href=https://github.com/codestates/Into-the-Forest-client/wiki/Work-flow>Work-flow<a>
     * <a href=https://github.com/codestates/Into-the-Forest-client/wiki/Wireframe>Wireframe<a>
     * <a href=https://github.com/codestates/Into-the-Forest-client/wiki/API>API<a>
-    * <a href=https://github.com/codestates/Into-the-Forest-client/wiki/Prototype>Prototype<a>
